@@ -1,3 +1,4 @@
+"logic"
 """
  * Copyright 2020, Departamento de sistemas y Computación,
  * Universidad de Los Andes
@@ -172,7 +173,8 @@ def add_book_tags_file(catalog, booktagsfile):
     :rtype: dict
     """
     # TODO: Mods de Est-1, Est-2 y Est-3 en el Lab 2
-    catalog["book_tags"] = set.new_set()
+    bt = set.load_set(set.new_set(), booktagsfile)
+    catalog["book_tags"] = bt
     return catalog
 
 
@@ -206,6 +208,7 @@ def add_book_tag(catalog, booktag):
 
 def book_size(catalog):
     # TODO: Mods de Est-3 en el Lab 2
+    
     return set.size(catalog["books"])
 
 
