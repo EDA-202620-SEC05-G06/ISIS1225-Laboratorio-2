@@ -31,17 +31,10 @@ import csv
 import os
 
 # Importar el modulo de la estructura de datos set
-from DataStructures import Set as set
-
+from DataStructures.Set import set
+#from DataStructures import Set as set
 # Directorio de datos de los archivos
 data_dir = os.path.dirname(os.path.realpath('__file__')) + '/Data/'
-
-"""
-La lógica se encarga de procesar los datos y realizar las operaciones
-sobre ellos. En este caso, se encarga de cargar los datos y realizar
-las consultas sobre ellos.
-"""
-
 
 def new_logic():
     """
@@ -69,6 +62,7 @@ def new_logic():
 
     # Inicialización de las estructuras de datos
     catalog["books"] = set.new_set()
+    #catalog = {'books': None, 'tags': None, 'book_tags': None}
     catalog["tags"] = set.new_set()
     catalog["book_tags"] = set.new_set()
 
