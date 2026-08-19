@@ -116,7 +116,7 @@ def last_book(app):
     """
     Devuelve el último libro cargado en el conjunto de libros
     """
-    last= logic.last_book(app)
+    last = logic.last_book(app)
     return last
 
 
@@ -148,7 +148,8 @@ def main():
             
 
             # TODO: Mods de Est-2 en el Lab 2
-            print("Primer libro cargado:\n " + str(first))
+            last = last_book(app)
+            print("Último libro cargado:\n " + str(last))
 
         elif int(inputs[0]) == 2:
             print("Cargando información de tags....")
