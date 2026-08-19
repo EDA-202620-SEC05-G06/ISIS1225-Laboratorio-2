@@ -40,7 +40,7 @@ Los estudiantes editan esta sección para agregar sus nombres, correos electrón
 
 1. Dennys Lozano,202413859 da.lozanom1@uniandes.edu.co
 2. Nicolas Fajardo Aguirre,202413083, n.fajardoa@uniandes.edu.co
-3. Nicolas Fajardo Aguirre,202413083, n.fajardoa@uniandes.edu.co
+3. Christian Bravo, 202322012, ca.bravom@uniandes.edu.co
 
 
 
